@@ -1,0 +1,151 @@
+{
+  "edition_type": "learning_edition",
+  "schema_version": 2,
+  "slug": "2026-11-30-learning",
+  "date": "November 30, 2026",
+  "title": "Pricing transitions, feature audits, and working with staff designers",
+  "dek": "Design a customer transition before retiring legacy plans. Learn when low feature usage needs investigation, and how staff designers can resolve shared experience problems.",
+  "reading_time": "12 min read",
+  "topics": ["Pricing transitions", "Product retirement", "Feature investment", "Design leadership"],
+  "editor_note": "Research reviewed November 30, 2026, in UTC. Historical practitioner accounts support these lessons; no current frontier development is claimed. The proposed methods are editorial synthesis, and all worked decisions are explicitly hypothetical.",
+  "coverage_note": "The Superhuman case returns from October 12 for a different decision: customer transition rather than packaging discovery. This sample-based book assessment follows November 16; earlier coverage gaps remain unfilled. Controlled pricing outcomes, causal growth-loop measurement, and deeper book access remain research gaps.",
+  "practice": {
+    "title": "Design the customer transition before retiring legacy plans",
+    "learning_objective": "Separate destination-plan mapping from changes to access, charges, and customer commitments. Build a transition register that identifies which accounts can move and which must wait.",
+    "evidence_type": "practitioner_self_report",
+    "problem": "A team agrees on a new pricing page but remains undecided about existing customers. Old discounts, entitlements, and billing terms may not map cleanly to the new plans. A launch date does not resolve those differences.",
+    "old_approach": "PricingSaaS interviewed Superhuman's Gaurav Vohra and Alex Rodrigues about a pricing change introduced in mid-2024.[1] The account describes customer interviews and quantitative research before implementation.[1] Choosing the destination structure still left a separate decision about moving existing customers.[1]",
+    "method": [
+      {
+        "title": "What the practitioners did",
+        "body": "Rodrigues reports deliberately retiring legacy plans rather than supporting them indefinitely.[1] Vohra describes a long tail of legacy SKUs and an explicit old-to-new mapping table.[1] He describes planning that implementation over six months.[1]"
+      },
+      {
+        "title": "Distinguish the different clocks",
+        "body": "The article reports up to three months for customers to switch plans.[1] It also describes an annual-billing option that preserved the existing price point for a year.[1] Implementation duration, customer notice, and temporary price protection are different commitments."
+      },
+      {
+        "title": "Extend the mapping beyond plan names",
+        "body": "Our proposed method adds account commitments and release conditions to the mapping artifact. A destination plan answers what an account becomes, but not when its charges or access change. A technically correct migration could still remove a required workflow."
+      },
+      {
+        "title": "Inventory commitments before grouping accounts",
+        "body": "Start with current entitlements, billing terms, negotiated exceptions, and applicable commitments. Group accounts only after checking which differences change their transition. This resolves whether apparently identical plan names conceal different obligations."
+      },
+      {
+        "title": "Assign uncertain terms to an owner",
+        "body": "Ask the responsible contract owner to review uncertain terms and record each unresolved exception. The billing system's ability to change a SKU does not establish permission to change access. An exception needs a named owner before it can become a release condition."
+      },
+      {
+        "title": "Test access and charges separately",
+        "body": "For each cohort, specify the destination plan and effective dates for access, billing, and protection expiry. An invoice preview tests the charge, while an entitlement check tests what the customer can still do. Passing either check alone leaves the other uncertainty unresolved."
+      },
+      {
+        "title": "Compare transition policies",
+        "body": "Mandatory migration can reduce legacy maintenance but requires a credible transition for affected accounts. Optional migration preserves choice but may leave teams maintaining multiple systems. Indefinite grandfathering avoids an immediate switch while creating a continuing maintenance commitment."
+      },
+      {
+        "title": "Avoid treating one company's choice as a rule",
+        "body": "Rodrigues also describes retaining legacy access while requiring migration for new features as an alternative.[1] His comparison with another company was not independently checked. Choose using local obligations, migration risk, and the cost of continued support."
+      },
+      {
+        "title": "Rehearse exceptions before releasing a cohort",
+        "body": "Test representative account states, including discounts, annual commitments, and features missing from the destination. Require an explicit resolution for each mismatch. This determines which cohorts can move, rather than treating a successful happy-path migration as universal readiness."
+      },
+      {
+        "title": "Give someone authority to pause",
+        "body": "Define who can pause an affected cohort and how billing or access errors will be corrected. Support reports about lost access require different action than cancellations after a correctly communicated price change. Separate migration defects from commercial rejection before deciding what to repair."
+      },
+      {
+        "title": "Preserve evidence for the outcome review",
+        "body": "Cancellations alone cannot establish the causal effect of migration. Acquisition mix, product quality, or customer budgets can offer competing explanations. Preserve cohort definitions and exposure dates so later analysis can examine those alternatives."
+      },
+      {
+        "title": "Use this for changes affecting existing customers",
+        "body": "This method connects pricing implementation to product retirement and release-readiness decisions. A change affecting only new customers may not require the same migration register. An urgent security removal may need a different process with explicit responsibility for customer recovery."
+      },
+      {
+        "title": "Ask a leadership question before approving the date",
+        "body": "Who can stop the transition when the invoice is correct but the customer's workflow breaks? Resolve that authority before broad migration approval. Agreement on the new catalog does not settle responsibility for exceptions."
+      }
+    ],
+    "evidence": "The interview establishes reported use of a mapping table and deliberate transition terms.[1] It does not expose account-level contracts, migration defects, or a controlled retention comparison. The account-level checks above are our application, not a verified account of Superhuman's internal controls.",
+    "limitations": "The interview and pricing publisher have commercial incentives; independent outcome evaluation was not available. Do not copy the reported time periods as legal requirements or universally sufficient notice. Fewer SKUs can coexist with costly exceptions or customer losses.",
+    "worked_example": {
+      "kind": "hypothetical",
+      "label": "Hypothetical worked decision: retiring discounted team plans",
+      "situation": "All details below are invented. A collaboration product wants to replace several legacy plans with one standard team plan. Its initial proposal maps old plan names to the new plan and sets one migration date.",
+      "input": "The account inventory reveals annual commitments and monthly accounts with different feature rights. Some monthly customers use an export capability missing from the destination plan. The team has neither verified invoice previews nor evidence that a replacement export meets their needs.",
+      "alternatives": "Compare universal migration, indefinite grandfathering, and cohort-specific transition. Universal migration ignores the known differences; grandfathering avoids immediate disruption but retains the maintenance burden. Cohort-specific preparation allows investigation without committing every customer to the same path.",
+      "decision": "Choose cohort-specific preparation and withhold customer notices until the promised transitions are verified. The PM owns the register, finance verifies charges, engineering verifies access, and the contract owner resolves obligations. This authorizes implementation work, not the migration itself.",
+      "artifact": "Transition register: annual accounts wait for approved commitment and renewal treatment; finance must verify invoice previews. Monthly accounts with matching features move only after approved notice and successful billing and access checks. Monthly accounts missing export stay on hold until an accepted replacement or retained entitlement resolves the mismatch; unclassified accounts cannot move automatically.",
+      "limitations": "Observed here: different commitments and a feature mismatch; unknown: contractual exceptions, replacement suitability, and customer acceptance. Validated invoices and a workable export replacement could release the corresponding cohort, while unresolved commitments keep it on hold. Unexpected billing or access failures pause the affected path and trigger correction."
+    },
+    "source_ids": [1]
+  },
+  "book": {
+    "title": "The Staff Designer: Grow, Influence, and Lead as an Individual Contributor",
+    "author": "Catt Small",
+    "publication_date": "December 2025",
+    "access_basis": "This assessment uses publisher metadata and selected Chapter One prose, not the full book or later chapters.[3][4] Rosenfeld Media lists December 2025, a 200-page paperback, and a separate ebook ISBN.[4] Format-specific release dates, images, and independent effectiveness evidence were not assessed.",
+    "thesis": "Small describes staff designers as hands-on senior leaders without direct reports.[3] They can own design strategy and experience quality across a major product area.[3] Her argument addresses role ambiguity and distinguishes staff contribution from senior execution and people management.[3]",
+    "ideas": [
+      {
+        "title": "Direction should produce an inspectable artifact",
+        "body": "Small describes staff designers creating a visionary prototype that other teams can divide into implementation work.[3] She also expects concrete design artifacts rather than advice alone.[3] For a PM, the useful request is an experience model that exposes conflicting states and dependencies."
+      },
+      {
+        "title": "Hands-on leadership differs from people management",
+        "body": "The excerpt describes overlapping leadership responsibilities without making the staff role a management role.[3] Agree on experience decisions separately from staffing and performance responsibilities. Otherwise, the designer can become accountable for coordination without authority to resolve the underlying conflict."
+      },
+      {
+        "title": "Shared components need shared maintenance",
+        "body": "Small's platformer archetype creates reusable documentation and components.[3] She warns against excessive documentation and recommends involving teammates in maintenance.[3] Test proposed standards by identifying the repeated decision they improve and who will maintain them."
+      },
+      {
+        "title": "Match the contribution to the situation",
+        "body": "The chapter describes staff designers adapting their archetypes to ambiguous projects.[3] It cautions against excessive vision work when a project simply needs delivery.[3] Agree on the needed contribution before permanently labeling a designer as the visionary or documentation expert."
+      },
+      {
+        "title": "Hypothetical application: disagreeing account states",
+        "body": "In this invented example, billing and workspace teams define suspended accounts differently and propose incompatible recovery paths. Leadership considers requiring a staff designer to approve every screen. Choose a bounded shared-state model instead of a permanent approval gate or independent implementation."
+      },
+      {
+        "title": "The resulting working agreement",
+        "body": "The staff designer works with both teams on allowed actions, messages, transitions, and recovery. The output is a state-transition table plus an unresolved-policy list. The PM coordinates priorities, engineering checks feasibility, and the policy owner resolves commercial disagreements."
+      },
+      {
+        "title": "What would change that decision",
+        "body": "The conflicting definitions are observed only within this hypothetical; their conceptual, technical, or commercial causes remain unknown. Reopen the decision if a common model exposes incompatible policies or users cannot recover during prototype testing. Interface design cannot resolve an unassigned commercial decision."
+      }
+    ],
+    "critique": "Small says equal excellence across every facet is unreasonable, yet also recommends equal investment across focus areas.[3] The inspected passages do not give a clear allocation rule for competing demands. Her experience and reported career-ladder review support role discussion, not proof that adopting the model improves product outcomes.[3]",
+    "audience": "PMs partnering with senior individual-contributor designers, especially where cross-team responsibility is unclear. Use the sample to negotiate a working agreement rather than impose a universal job definition.",
+    "verdict": "Selective read",
+    "verdict_reason": "The inspected material gives useful language for hands-on leadership, shared artifacts, and responsibility boundaries. A full-book endorsement or a verdict on unseen influence techniques would exceed the available evidence. This is a recent-book assessment, not a new-release announcement.",
+    "source_ids": [3, 4]
+  },
+  "foundation": {
+    "title": "Interpret feature usage against the task opportunity",
+    "original": "Des Traynor's 2014 feature audit separates audience reach from frequency of use.[2] He distinguishes retirement, wider adoption, greater frequency, and deliberate improvement as possible responses.[2] He also recommends evaluating enterprise features within their relevant customer audience.[2]",
+    "misuse": "Low usage alone does not establish which intervention will help. Repeatedly asking why can generate hypotheses, but it does not prove a single cause; Traynor also warns against relying on one customer.[2] Our extension checks eligibility, occasions of need, and successful task completion before selecting an intervention.",
+    "worked_example": {
+      "kind": "hypothetical",
+      "label": "Hypothetical worked decision: annual audit exports",
+      "situation": "All details here are invented. A business product has low monthly use of an annual audit export. Leadership proposes repeated reminders, while support records describe failed exports during actual audits.",
+      "input": "The inputs are usage events, reports of failed attempts, and an annual task. The team does not know how many eligible accounts currently need an audit. It also does not know whether completed files satisfy auditors.",
+      "alternatives": "Compare reminders, output repair, retirement, and leaving the feature unchanged. Choose a bounded investigation of failed exports before promotion or retirement. This addresses evidence of task failure without assuming every low-usage feature needs more engagement.",
+      "decision": "Trace failed attempts and compare successful and unsuccessful task histories to distinguish reliability problems from low need or unsuitable output. The PM defines the task, engineering checks failures, and research checks file suitability. Use this investigation for ambiguous investment choices, not to postpone fixing a known defect.",
+      "artifact": "Decision record: assess administrators with an audit need during the observation period; inspect attempts, completed exports, accepted files, and alternatives. Defer reminders and retirement while investigating failures. Reliable, suitable exports plus documented unawareness would support targeted promotion; a successful download alone does not establish completed work.",
+      "limitations": "The original audit excludes administrative features, which limits its scope rather than making account reliability unimportant.[2] For annual obligations, assess completion when the need occurs instead of maximizing monthly engagement; no measured uplift from this adaptation is established. Team question: what evidence would show that this feature should work better rather than be used more often?"
+    },
+    "source_ids": [2]
+  },
+  "developments": [],
+  "sources": [
+    {"id": 1, "title": "How Superhuman Rebuilt Its Pricing Model for GTM Teams", "url": "https://newsletter.pricingsaas.com/p/inside-superhumans-pricing-evolution"},
+    {"id": 2, "title": "Before you plan your product roadmap", "url": "https://www.intercom.com/blog/before-you-plan-your-product-roadmap"},
+    {"id": 3, "title": "Sample Chapter: The Staff Designer", "url": "https://rosenfeldmedia.com/sample-chapter-the-staff-designer"},
+    {"id": 4, "title": "The Staff Designer: publisher catalog", "url": "https://rosenfeldmedia.com/books/the-staff-designer"}
+  ]
+}
