@@ -1,0 +1,221 @@
+{
+  "edition_type": "learning_edition",
+  "schema_version": 2,
+  "slug": "2026-12-14-learning",
+  "date": "December 14, 2026",
+  "title": "Growth investment, experiment precision, and team design",
+  "dek": "Use a growth model to choose an investigation, distinguish precision from observation time, and separate team skill gaps from shared-service problems.",
+  "reading_time": "13 min read",
+  "topics": [
+    "Growth investment",
+    "Experimentation",
+    "Team design",
+    "Platform leadership"
+  ],
+  "editor_note": "Research reviewed December 14, 2026, in UTC. Historical practitioner accounts and original research support the lessons; no frontier release is claimed. Proposed applications are editorial synthesis, and all worked decisions are hypothetical.",
+  "coverage_note": "This bounded book assessment follows November 30; substantive revised chapters remain inaccessible. December 7 research was prepared but has no published edition in this archive. Earlier coverage gaps remain, alongside open questions about pricing outcomes, causal growth loops, and documented AI-native PM practice.",
+  "developments": [],
+  "practice": {
+    "title": "Use a growth model to choose an investigation",
+    "learning_objective": "Distinguish modeled leverage from achievable movement before assigning a growth target. Build an experiment-selection record that separates known inputs, assumed improvements, and missing evidence.",
+    "evidence_type": "practitioner_self_report",
+    "problem": "A product leader must choose between onboarding improvements and better experiences for established customers. A model predicts more growth from retention, but the team cannot identify an intervention that will deliver that improvement. The investment decision remains open.",
+    "old_approach": "Former CPO Jorge Mazal describes failed attempts to copy game mechanics and pursue referrals at Duolingo.[2] His account traces the later modeling approach to retention segmentation at Zynga and scenario modeling at MyFitnessPal.[2] This is an adapted historical method, not a new invention.",
+    "method": [
+      {
+        "title": "The practitioner workflow",
+        "body": "Duolingo's Erin Gustafson describes stalled daily-active-user growth and experiments that struggled to move that total.[1] The team classified learners into activity states and tracked transitions between those states.[1] It then simulated changes to individual rates to identify promising growth opportunities.[1]"
+      },
+      {
+        "title": "Why population transitions matter",
+        "body": "The model connects population sizes with the rates at which customers move between activity states.[1] Established users who return remain available to return again, creating repeated opportunities for their retention rate to affect activity.[2] That mechanism can make a small rate change important without making it attainable."
+      },
+      {
+        "title": "Check whether the metric can move",
+        "body": "Gustafson reports two subsequent tests: whether current-user retention could move, and whether moving it increased daily activity.[1] Mazal says the team could not find earlier experiments that had moved that retention metric.[2] The simulation identified a search direction before it supplied a proven intervention."
+      },
+      {
+        "title": "Our proposed extension",
+        "body": "Our proposed method below is editorial synthesis. It connects sensitivity analysis to product discovery and experiment design. It does not claim to reproduce Duolingo's internal PM process."
+      },
+      {
+        "title": "Define the population",
+        "body": "Write explicit eligibility rules and observation windows for each state. Reconcile account identities before counting transitions; Duolingo describes doing this through an account-aliasing process.[1] This investigates whether apparent customer movement reflects behavior or fragmented identity records."
+      },
+      {
+        "title": "Match the interval to the task",
+        "body": "Choose a usage interval that fits the customer task. A daily learning model is not automatically appropriate for annual compliance or occasional travel. Keep population definitions fixed when comparing scenarios."
+      },
+      {
+        "title": "Separate leverage from feasibility",
+        "body": "Change one assumed rate while holding the other assumptions fixed. Record the resulting activity change, then vary the assumed improvement across a plausible range. This reveals which conclusions depend on an optimistic input rather than a robust opportunity."
+      },
+      {
+        "title": "Find an intervention mechanism",
+        "body": "Next, identify a concrete barrier that a product change could remove. Customer accounts and failed-task traces can reveal such a mechanism. A high-sensitivity metric without a credible intervention should receive investigation funding, not a delivery promise."
+      },
+      {
+        "title": "Compare difficulty as well as modeled effect",
+        "body": "Compare implementation cost and time alongside the modeled opportunity. An intervention with a smaller possible effect can deserve priority when its mechanism is clearer. Do not mistake an equally sized percentage change for equally difficult work."
+      },
+      {
+        "title": "Test the intervention",
+        "body": "Define eligible customers before exposure and compare a proposed repair with the unchanged experience. Preserve assignment when analyzing outcomes instead of selecting customers by behavior the treatment may have changed. This keeps the experiment focused on the intervention's effect."
+      },
+      {
+        "title": "Check customer benefit",
+        "body": "Measure successful customer work alongside return behavior and harms. More visits would not by itself establish more learning, better decisions, or easier task completion. Specify the benefit the intervention is supposed to create before choosing the success metric."
+      },
+      {
+        "title": "Recheck population limits",
+        "body": "Gustafson raises concerns about practical retention ceilings and increasingly broad aggregate segments.[1] Before raising a target, investigate whether the remaining population faces different constraints. Segmentation is useful only when it changes an intervention or interpretation."
+      },
+      {
+        "title": "When to use another approach",
+        "body": "Use this method for competing lifecycle investments with measurable transitions. Prefer direct defect repair when the problem and remedy are already established. Recheck the model when usage patterns, acquisition mix, or product purpose change."
+      }
+    ],
+    "evidence": "The authors collaborated on the model; their accounts are not independent replication.[1][2] Mazal also acknowledges that early leaderboard analysis lacked a statistical-significance calculation for the focal retention metric.[2] The case supports the reported workflow more strongly than attribution of total company growth to that workflow.",
+    "limitations": "Gustafson describes simulated 2% month-over-month changes.[1] Mazal describes changing one rate by 2% each quarter for three years.[2] These settings conflict, so this edition does not combine their numerical outputs or reproduce their ranking.",
+    "source_ids": [
+      1,
+      2
+    ],
+    "worked_example": {
+      "kind": "hypothetical",
+      "label": "Hypothetical worked decision: repeat practice versus onboarding",
+      "situation": "All inputs, observations, and decisions in this example are invented. A daily practice product can investigate either a repeat-task failure or confusing onboarding. Its PM has capacity for one initial investigation.",
+      "input": "Assume 10,000 established users have an 80% next-day return rate. Assume 1,000 new users have a 20% next-day return rate. The scenarios increase those rates by one and five percentage points respectively.",
+      "alternatives": "Compare investigating repeat-task failures with investigating confusing onboarding. The established-user scenario adds 100 next-day active users; the new-user scenario adds 50. These verified one-step calculations are assumptions, not observed gains or achievable-effect estimates.",
+      "decision": "Suppose support records describe lost progress during repeat practice, while the onboarding mechanism remains unclear. Choose a bounded investigation of lost progress before funding the full repair. The decision rests on a testable failure mechanism as well as modeled leverage.",
+      "artifact": "Experiment-selection record: investigate lost progress without promising 100 additional users. Require a reproducible failure, affected population, repair estimate, and test proposal before funding the repair. Measure return behavior and completed practice, with reliability and harm checks.",
+      "limitations": "Observed within this hypothetical: different populations and reports of lost progress; unknown: prevalence, repair cost, achievable improvement, and persistence. Rare failures or expensive repairs would favor investigating onboarding, especially if its mechanism becomes clearer. These scenarios exclude later days and changes in other rates."
+    }
+  },
+  "foundation": {
+    "title": "Precision is different from observation",
+    "original": "The 2013 CUPED paper uses pre-experiment data to improve the sensitivity of randomized experiments.[3] It builds on established control-variate and stratification methods and reports deployment at Bing.[3] This is a statistical foundation, not a recent frontier development.",
+    "misuse": "Historical behavior can explain outcome variation unrelated to the tested feature. CUPED changes the treatment-effect estimator rather than the business metric.[4] Better precision cannot reveal repeat purchases or renewals that have not yet occurred.",
+    "source_ids": [
+      3,
+      4
+    ],
+    "worked_example": {
+      "kind": "hypothetical",
+      "label": "Hypothetical worked decision: a reorder reminder",
+      "situation": "All numbers below are invented. A team measures completed purchases per randomized customer over a fixed observation window. Its decision requires observing repeat behavior, so it asks whether precision or elapsed customer experience is the constraint.",
+      "input": "Assume an estimated lift of 0.15 purchases and an unadjusted standard error of 0.10. Assume historical validation supports a remaining variance fraction of 0.64. Hold the point estimate constant solely to illustrate the precision change.",
+      "alternatives": "Standard error scales with the square root of variance: 0.10 × √0.64 = 0.08. Using estimate ± 1.96 standard errors, the approximate 95% interval changes from [-0.046, 0.346] to [-0.0068, 0.3068]. Both intervals include zero, so neither supports a positive-effect conclusion under this illustrative criterion.",
+      "decision": "Compare validating adjustment, collecting more eligible traffic, and deferring the decision. Choose to validate CUPED while retaining the full customer observation window. Include all randomized eligible customers, including those without purchase history.",
+      "artifact": "Estimator-readiness record: an experimentation specialist owns covariate selection, calibration, and missing-history handling. Require historical checks or an A/A test with identical experiences across assigned groups before relying on adjustment. Release requires completed observation plus prespecified business and harm criteria.",
+      "limitations": "Microsoft reports substantial variation in gains across product surfaces and metrics.[4] The original paper addresses missing historical records and warns against covariates affected by treatment.[3] Reconsider adjustment if prediction is weak or calibration fails; better precision cannot repair invalid assignment."
+    }
+  },
+  "book": {
+    "title": "Team Topologies, second edition",
+    "author": "Matthew Skelton and Manuel Pais",
+    "publication_date": "September 23, 2025",
+    "access_basis": "This assessment uses the publisher description, selected first-edition Chapter One passages, and an original Creditas practitioner account.[5][6][7] Neither full book, substantive revised chapters, nor the added appendix was read. The publisher lists September 23, 2025; separate format dates were not established.[5]",
+    "thesis": "The publisher describes an adaptive approach built around team responsibilities, cognitive load, and explicit interaction patterns.[5] The first edition already argues that actual communication paths differ from formal reporting lines.[6] Its discussion retains a role for organization charts in regulatory and legal accountability.[6]",
+    "ideas": [
+      {
+        "title": "Broader ownership can create overload",
+        "body": "Creditas practitioners describe replacing handovers with fuller team ownership and collaborative planning.[7] They also report increased burdens in role clarity, process, and task complexity during the transition.[7] Their account complicates a simple promise that empowerment immediately reduces coordination costs."
+      },
+      {
+        "title": "Apply it before widening a remit",
+        "body": "Our application is to list new expertise and operational responsibilities before widening a team's remit. Include diagnosis and recovery, not only feature delivery. Otherwise, apparent autonomy may rely on an unacknowledged specialist."
+      },
+      {
+        "title": "Distinguish capability building from service ownership",
+        "body": "The Creditas account describes enabling teams for planning facilitation and mobile-development skills.[7] Mobile training focused on Benefits because its planned work required substantial interface development.[7] Credit Card already had a dedicated mobile developer.[7]"
+      },
+      {
+        "title": "Choose what teams should learn or consume",
+        "body": "The useful distinction is between teaching a team to perform work and providing a capability it should consume. Capability building should produce more independent execution. Shared-service investment needs evidence of a recurring common need beyond a local skill gap."
+      },
+      {
+        "title": "A platform requires a product boundary",
+        "body": "Later, Creditas teams encountered unreliable shared services without clear ownership.[7] The authors report that allocating time inside existing teams failed to produce meaningful progress.[7] Leadership then approved a platform focused on account management and transactions.[7]"
+      },
+      {
+        "title": "Funding does not settle the product decision",
+        "body": "The new platform team still needed internal-user research, incremental delivery, and scope definition.[7] The account warns against becoming the destination for work other teams do not want.[7] Funding a team therefore does not settle the internal product decision."
+      },
+      {
+        "title": "Inspect actual communication",
+        "body": "The first-edition text recommends examining expected and actual communication rather than relying on formal reporting structure.[6] That argument predates the revised edition.[6] New cases can extend the teaching without making the underlying method new."
+      },
+      {
+        "title": "Classify the dependency before changing the chart",
+        "body": "For PM leaders, classify blocked work by missing knowledge, required authority, and unreliable shared capability. Each category suggests a different intervention. A merger can preserve the same scarce expert while adding a larger coordination burden."
+      },
+      {
+        "title": "Hypothetical application: mobile account history",
+        "body": "All details are invented. Two product teams need a specialist for account-history changes. One lacks mobile experience, while both encounter inconsistent account-service responses."
+      },
+      {
+        "title": "Compare interventions",
+        "body": "Compare blanket training, immediate centralization, and separate bounded investigations. Choose supported mobile execution for the inexperienced team and shared-service diagnosis across both teams. Keep current incident ownership explicit while investigating."
+      },
+      {
+        "title": "The resulting dependency record",
+        "body": "The resulting artifact separates capability evidence from service evidence. Independent execution of a comparable mobile change would support ending temporary help. Repeated common service failures would support sustained ownership of account-history retrieval and response reliability."
+      },
+      {
+        "title": "What would change the decision",
+        "body": "Observed within the hypothetical: a skill gap and inconsistent responses. Unknown: recurrence, service scope, and the cost of dedicated ownership. Defer a permanent platform team until the shared-service diagnosis establishes a recurring need."
+      },
+      {
+        "title": "Evidence incentives",
+        "body": "The case host promotes the framework, and the book catalog is sales material. Use the case to understand possible mechanisms, not to forecast another organization's gains. The first-edition comparison establishes prior art without establishing the quality of revised chapters."
+      }
+    ],
+    "critique": "The Creditas authors report fewer customer-facing issues and faster related delivery after the platform intervention.[7] Their account combines training, planning, staffing, and software changes, so it cannot isolate the framework's causal contribution. Raw outcomes, comparison groups, and the cognitive-load survey instrument were not inspected.",
+    "audience": "PMs negotiating engineering and platform responsibilities can use these distinctions to diagnose recurring dependencies. Readers seeking a controlled evaluation of organizational redesign need more evidence.",
+    "verdict": "Selective read",
+    "verdict_reason": "The available material distinguishes skill development from sustained service ownership. Prioritize revised cases when access permits, but reserve judgment on the unread additions. This is a bounded assessment of a 2025 revision, not a full-book review or new-release alert.",
+    "source_ids": [
+      5,
+      6,
+      7
+    ]
+  },
+  "sources": [
+    {
+      "id": 1,
+      "title": "Meaningful metrics: How data sharpened the focus of product teams",
+      "url": "https://blog.duolingo.com/growth-model-duolingo"
+    },
+    {
+      "id": 2,
+      "title": "How Duolingo reignited user growth",
+      "url": "https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth"
+    },
+    {
+      "id": 3,
+      "title": "Improving the Sensitivity of Online Controlled Experiments by Utilizing Pre-Experiment Data",
+      "url": "https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf"
+    },
+    {
+      "id": 4,
+      "title": "Deep dive into variance reduction",
+      "url": "https://www.microsoft.com/en-us/research/articles/deep-dive-into-variance-reduction"
+    },
+    {
+      "id": 5,
+      "title": "Team Topologies, second edition: publisher catalog",
+      "url": "https://itrevolution.com/product/team-topologies-second-edition"
+    },
+    {
+      "id": 6,
+      "title": "Team Topologies: first-edition excerpt",
+      "url": "https://res.infoq.com/articles/book-review-team-topologies/en/resources/TTOP_excerpt_InfoQ-1572531146315.pdf"
+    },
+    {
+      "id": 7,
+      "title": "Creditas: Managing Team Cognitive Load with Team Topologies",
+      "url": "https://teamtopologies.com/industry-examples/creditas-managing-team-cognitive-load-with-team-topologies-for-fast-flow-of-value"
+    }
+  ]
+}
