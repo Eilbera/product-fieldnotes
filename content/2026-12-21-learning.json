@@ -1,0 +1,113 @@
+{
+  "edition_type": "learning_edition",
+  "schema_version": 2,
+  "slug": "2026-12-21-learning",
+  "date": "December 21, 2026",
+  "title": "Choosing a customer segment and testing shared assumptions",
+  "dek": "Separate enthusiastic customers from a viable target market, then identify the requirement that could defeat every proposed solution.",
+  "reading_time": "10 min read",
+  "topics": ["Customer segmentation", "Strategy", "Discovery", "Assumption testing"],
+  "editor_note": "Research reviewed December 21, 2026, in UTC. Historical practitioner reporting and established author teaching support this edition, not new frontier developments. Proposed applications are editorial analysis; both worked decisions are hypothetical.",
+  "coverage_note": "The last book assessment appeared December 14; the next approximate target is December 28. No additional book text was accessed this week. Open research gaps include documented pricing outcomes, causal growth measurement, deeper book access, and AI-native PM adoption.",
+  "developments": [],
+  "book": null,
+  "practice": {
+    "title": "Use enthusiasm to propose a segment, then test its boundaries",
+    "learning_objective": "Learn when stronger enthusiasm supports a customer-selection hypothesis rather than a claim of product improvement. Build a segment-validation record before changing positioning or acquisition spending.",
+    "evidence_type": "practitioner_self_report",
+    "problem": "A team has enthusiastic users, dissatisfied users, and more feature requests than it can address. It must choose between improving the broad experience and concentrating on a narrower group. A satisfaction average cannot settle that choice.",
+    "old_approach": "Rahul Vohra describes pressure to launch Superhuman without a framework for explaining readiness or choosing the next work.[1] He reports replacing that uncertainty with a survey, segmentation, and a recurring roadmap process.[1] The article displays November 12, 2018, making this historical practitioner learning.[1]",
+    "method": [
+      {
+        "title": "What Superhuman asked",
+        "body": "Superhuman surveyed people who had used the product at least twice during the preceding two weeks.[1] It asked about disappointment without the product, likely beneficiaries, the main benefit, and possible improvements.[1] The eligibility rule matters: this was evidence from active users, not everyone who might need email software."
+      },
+      {
+        "title": "How the answers changed priorities",
+        "body": "The team identified personas among enthusiastic respondents and narrowed its target population.[1] It then investigated less enthusiastic users who valued the same main benefit.[1] Vohra reports that this process raised the priority of mobile access and calendaring.[1]"
+      },
+      {
+        "title": "How the team allocated work",
+        "body": "Vohra describes dividing roadmap effort between strengthening valued benefits and addressing barriers for less enthusiastic users.[1] Projects received simple cost and impact categories.[1] This is a reported allocation choice, not evidence that every team should copy an equal split."
+      },
+      {
+        "title": "Changing the population changes the score",
+        "body": "Vohra reports an initial disappointment score of 22%, followed by 33% after segmentation and 58% after product work.[1] The first comparison changes the population being summarized. A higher percentage can identify a promising segment without showing that anyone's experience improved."
+      },
+      {
+        "title": "Keep selection separate from improvement",
+        "body": "Vohra says the team continually surveyed new users without surveying anyone more than once.[1] That does not establish stable recruitment or acquisition mix. The later score cannot isolate the roadmap's causal contribution without additional evidence."
+      },
+      {
+        "title": "Our proposed method",
+        "body": "The following safeguards are editorial synthesis, not a reconstruction of Superhuman's internal process. They connect segmentation to discovery and commercial validation. The output is a record of what to investigate before committing to a narrower market."
+      },
+      {
+        "title": "Preserve the original population",
+        "body": "Record eligibility rules, invitations, response counts, and the observation window before comparing segments. Keep the broad result visible beside narrower results. This distinguishes changes in customer experience from changes in who gets counted."
+      },
+      {
+        "title": "Investigate who never became eligible",
+        "body": "Keep a separate account of people who never reached the survey's usage threshold. Their absence may reflect poor fit, failed onboarding, or a reliability problem. An active-user survey cannot distinguish those explanations alone."
+      },
+      {
+        "title": "Define a segment you can recruit independently",
+        "body": "Describe the customer through observable work, constraints, and buying circumstances. Repeated document comparison is a task; enthusiasm about fast comparison is a response to a product. Recruitment should be possible before knowing someone's survey answer."
+      },
+      {
+        "title": "Compare contrasting experiences of the same task",
+        "body": "Recruit enthusiastic and less enthusiastic people who perform that task. Reconstruct a recent attempt and its workaround when the product failed. This investigates whether weaker enthusiasm reflects a repairable barrier or a different underlying need."
+      },
+      {
+        "title": "Diagnose the request",
+        "body": "A report of missing comments might reflect synchronization, permissions, or confusion about which version was shared. Each explanation points to different work. Treat the requested feature as a clue until the underlying failure can be reproduced."
+      },
+      {
+        "title": "Test reachability and payment separately",
+        "body": "Recruit another cohort using the task definition rather than the original enthusiasm labels. Track recruitment effort, successful work, continued use, and actual payment over a relevant observation window. Record buyer and user separately when they differ."
+      },
+      {
+        "title": "Choose the next investment",
+        "body": "Compare a targeted repair, broader onboarding work, and a change in positioning. Fund the investigation that could change that choice, rather than converting a retrospective score into an acquisition forecast. An enthusiastic segment may still be too expensive to reach or too small to sustain the business."
+      },
+      {
+        "title": "When another approach is better",
+        "body": "Use this method when customer selection and conflicting feature requests are both unresolved. Do not use it to postpone a known reliability repair or escape existing customer commitments. Evidence about a segment does not cancel obligations to customers outside it."
+      }
+    ],
+    "evidence": "The case documents a founder's reported workflow, not independently evaluated outcomes.[1] Vohra credits Sean Ellis for the disappointment question and Julie Supan for the customer-profile framework.[1] Segmentation is established practice; this edition does not present it as an invention.",
+    "limitations": "The article also describes the segmentation change as a 10% jump, which does not match its reported endpoints.[1] We did not inspect raw responses, charts, the interactive dataset, or independent commercial outcomes. Its success narrative supports understanding the method more strongly than forecasting its results.",
+    "source_ids": [1],
+    "worked_example": {
+      "kind": "hypothetical",
+      "label": "Hypothetical worked decision: a document-review product",
+      "situation": "All observations, counts, and decisions here are invented. A document-review product must choose between broad feature development and investigating a narrower customer group. Some recurring reviewers report losing comments during handoff.",
+      "input": "Among 40 recurring reviewers, 20 would be very disappointed without the product: 50%. Among 60 occasional readers, six give that answer: 10%. Combined, 26 of 100 respondents give that answer: 26%.",
+      "alternatives": "Selecting reviewers raises the displayed score from 26% to 50%, a 24-percentage-point difference, without changing any response. Compare building every requested feature, narrowing positioning immediately, and investigating reviewers before reallocating acquisition spending. These verified calculations describe invented inputs, not observed gains or statistical significance.",
+      "decision": "Choose a bounded investigation of comment handoff and independent recruitment of recurring reviewers. The concentrated enthusiasm suggests a segment worth testing; the complaint suggests a possible repair. Neither establishes a viable market or warrants abandoning current customers.",
+      "artifact": "Segment-validation record: research reconstructs successful and failed handoffs; engineering tests synchronization, permissions, and version confusion. The PM owns independent recruitment, buyer identification, and the next funding decision. Before recruitment starts, the PM must specify acceptable recruitment cost and the paid-use observation window.",
+      "limitations": "Known within the hypothetical: concentrated enthusiasm and reported comment loss; unknown: prevalence, repair cost, reachability, retained use, and payment. Reproducible failures plus sustained paid use would support a targeted repair and narrower positioning. Expensive recruitment or onboarding failures across both groups would redirect the investigation."
+    }
+  },
+  "foundation": {
+    "title": "Test a shared dependency before ranking implementations",
+    "original": "Teresa Torres and Hope Gurion recommend comparing alternatives against explicit criteria rather than evaluating a favored solution alone.[2] Torres distinguishes testing an underlying requirement from testing an entire idea.[3] Her newspaper example identifies a desire to share articles as a requirement shared by several proposed mechanisms.[3]",
+    "misuse": "Comparing interfaces cannot resolve a critical uncertainty that every interface shares. Our application is to distinguish requirements shared by all options from those that separate them. Investigate a shared requirement first when it is critical, uncertain, and capable of changing the investment.",
+    "source_ids": [2, 3],
+    "worked_example": {
+      "kind": "hypothetical",
+      "label": "Hypothetical worked decision: delegated report approval",
+      "situation": "All circumstances here are invented. A reporting product receives complaints about slow approval. The team compares an email approval link with an approval panel inside the product.",
+      "input": "Both options assume the recipient has authority to approve. Suppose interviews indicate that recipients often ask a separate budget owner for permission. A faster control may leave the actual delay unchanged.",
+      "alternatives": "An email link additionally requires safe action outside the product; a panel requires timely product visits. Compare immediate interface prototyping, investigating authority, and retaining the current workflow. Keep the unchanged workflow available rather than selecting a winner that still misses the business deadline.",
+      "decision": "Investigate authority before funding either interface, because its absence could defeat both options. With consent, reconstruct a recent approval across the requester, recipient, and budget owner. Ask the customer's accountable process owner to confirm who can make the binding decision.",
+      "artifact": "Approval-dependency record: list recipient authority as shared, outside-product access as email-specific, and timely visits as panel-specific. Research records the actual approval sequence; the PM owns the decision and required completion deadline. Reopen interface comparison if recipients already have authority; investigate routing if the binding decision belongs elsewhere.",
+      "limitations": "Permission-seeking may reflect unclear accountability or fear of mistakes rather than missing authority. Compare recent sequences and evidence across tests, consistent with Torres's warning against deciding from a single result.[3] Team question: which uncertain requirement would make every current option fail?"
+    }
+  },
+  "sources": [
+    {"id": 1, "title": "How Superhuman Built an Engine to Find Product Market Fit", "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit"},
+    {"id": 2, "title": "Why There's No Single Right Way to Do Discovery: Part 3", "url": "https://www.producttalk.org/no-single-right-way-3"},
+    {"id": 3, "title": "Assumption Testing: Everything You Need to Know to Get Started", "url": "https://www.producttalk.org/assumption-testing"}
+  ]
+}
