@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The seat price stayed the same. Who pays for the agent? · Product Fieldnotes</title>
-<meta name="description" content="GitHub changed what counts as a unit of work. Follow the money through Copilot, try the budget simulator, then borrow a rule from Basecamp for saying no to an extension.">
+<title>When more customers use your AI feature, do you lose money? · Product Fieldnotes</title>
+<meta name="description" content="You’re about to add AI research to a $20 writing app. Should you include unlimited reports, raise the price or charge extra? Work out where the plan breaks even, then see how GitHub handled the same choice.">
 <link rel="stylesheet" href="../assets/css/press.css">
 <script defer src="../assets/js/press.js"></script>
 </head><body id="top">
@@ -10,30 +10,39 @@
 <header><a class="logo" href="../index.html">Product Fieldnotes</a><a href="../archive.html">Archive ↗</a><button type="button" id="theme" aria-label="Toggle color theme">◐</button></header>
 <main>
 <section class="cover">
-<div><small>December 27, 2026 &nbsp; / &nbsp; 7 min read</small><h1>The seat price stayed the same. Who pays for the agent?</h1><p>GitHub changed what counts as a unit of work. Follow the money through Copilot, try the budget simulator, then borrow a rule from Basecamp for saying no to an extension.</p></div>
+<div><small>December 27, 2026 &nbsp; / &nbsp; 8 min read</small><h1>When more customers use your AI feature, do you lose money?</h1><p>You’re about to add AI research to a $20 writing app. Should you include unlimited reports, raise the price or charge extra? Work out where the plan breaks even, then see how GitHub handled the same choice.</p></div>
 <nav aria-label="In this issue"><small>In this issue</small>
-<a href="#part-1"><span>01</span> Field case <span>↓</span></a><a href="#part-2"><span>02</span> Product teardown <span>↓</span></a><a href="#part-3"><span>03</span> Workbench <span>↓</span></a><a href="#part-4"><span>04</span> Bookshelf <span>↓</span></a><a href="#part-5"><span>05</span> Leadership <span>↓</span></a></nav></section>
+<a href="#part-1"><span>01</span> The pricing decision <span>↓</span></a><a href="#part-2"><span>02</span> GitHub’s choice <span>↓</span></a><a href="#part-3"><span>03</span> Try the numbers <span>↓</span></a><a href="#part-4"><span>04</span> Protecting team time <span>↓</span></a><a href="#part-5"><span>05</span> Executive communication <span>↓</span></a></nav></section>
 <div id="stories">
-<article id="part-1"><small>01 &nbsp; / &nbsp; Field case</small><div>
-<h2>What a request used to hide</h2>
-<p>A developer asks what a function does. Another sends an agent off for hours to change a repository. GitHub says those two requests could cost the customer the same under its old system.<a href="#source-1">[1]</a></p>
-<p>A request made sense as a rough measure of how often somebody asked for help. Once the software could keep working after the person walked away, the request stopped telling the supplier much about the cost of saying yes.</p>
-<p>For its June 2026 transition, GitHub kept Copilot Business at $19 per seat per month. It replaced premium requests with credits that reflect the model and the volume of input, output and cached text.<a href="#source-1">[1]</a> Code completions and Next Edit suggestions stayed outside that meter.<a href="#source-1">[1]</a></p>
-<p>That last choice deserves attention. Imagine asking developers to consider the price of every small suggestion as they type. Keeping that interaction included protects a habit. A long delegated task gives the user a more natural moment to weigh cost against benefit.</p>
-<p>GitHub also announced a bill preview and temporary extra credits for existing business customers.<a href="#source-1">[1]</a> Those solve different problems. A preview helps the buyer understand the new unit. A temporary allowance postpones the financial consequence.</p>
-<p>The standard Business allowance was $19 in credit value per seat. The announced June through August promotion raised that to $30 for existing Business customers.<a href="#source-1">[1]</a> A purchasing team using only those months to forecast spending could miss the jump when that cushion disappeared.</p>
-<p>I would put two totals on every transition invoice: what you owe today and what the same work would cost without the promotion. That makes the first ordinary invoice less of a surprise. GitHub’s announcement explains its rationale, but gives us no measure of renewal or margin improvement.</p>
+<article id="part-1"><small>01 &nbsp; / &nbsp; The pricing decision</small><div>
+<h2>Your most active customer costs you $25 a month</h2>
+<p>Imagine you manage a writing app. Customers pay $20 a month to check grammar and rewrite emails. Now your team wants to let them upload hundreds of documents and ask for a research report.</p>
+<p>The feature is popular in a trial. Sales wants to advertise unlimited reports. Before you agree, you need to know what happens to the business if customers use it every day.</p>
+<p>Here’s a hypothetical month. A light user costs $2 to serve, leaving $18 from the subscription. A regular user costs $10, leaving $10. A heavy user costs $45, so you lose $25 on that account before paying for salaries or other fixed expenses.</p>
+<p>The whole plan could still make money if enough people use it lightly. The risk is that a successful launch changes the mix. Last month’s light users can become next month’s heavy users without paying a dollar more.</p>
+<p>You can calculate the tipping point. Suppose the basic writing tools cost $2 per customer each month and every research report costs another 30 cents. The remaining $18 covers 60 reports. Report 61 puts that account in the red.</p>
+<p>That’s a ceiling under these assumptions, not a recommended allowance. You still need money to run the company. And if a report fails twice before it succeeds, you pay for all three attempts.</p>
+<p>This is where the example connects to GitHub. Its AI coding assistant could spend hours on a single task.<a href="#source-1">[1]</a> How much work should one subscription cover?</p>
+<section class="note"><small>How to use this in your next launch review</small><p>Ask engineering for the cost of a finished report, including failed attempts. Ask analytics how many reports typical and heavy users complete each month.</p><p>Compare each group’s monthly cost with what it pays. If the gap disappears for frequent users, decide which work you can afford to include before Sales promises unlimited use.</p></section></div></article>
+<article id="part-2"><small>02 &nbsp; / &nbsp; GitHub’s choice</small><div>
+<h2>Which features should stay in the subscription?</h2>
+<p>GitHub Copilot helps developers write software. A company can buy a subscription for each developer. GitHub says a quick question and hours of automated coding could count equally against the old allowance.<a href="#source-1">[1]</a></p>
+<p>The customer made one request either way. GitHub had to pay for very different amounts of computing work. If you owned that product, you’d have several options. Here’s how I’d compare them.</p>
+<p>Raise everyone’s subscription price. Buyers can still predict their bills, but people who only ask occasional questions may leave rather than pay for features they rarely use.</p>
+<p>Cap expensive jobs. That limits your costs, but the customer who gets the most value from the product could run out of access halfway through a project.</p>
+<p>Charge for every use. The bill can follow the work closely, but a customer has to think about cost every time they accept a suggestion.</p>
+<p>Combine a subscription with extra charges. Customers get a predictable starting price and can pay to keep working. The challenge is making sure the person approving the bill understands what can increase it.</p>
+<p>GitHub chose that last approach for Copilot Business. In June 2026 it kept the $19 monthly price per developer. It introduced credits for AI work, with usage depending on the model and how much text it processes.<a href="#source-1">[1]</a></p>
+<p>GitHub kept everyday code completions and editing suggestions outside the credit system.<a href="#source-1">[1]</a> I think that’s the choice worth borrowing. A developer might accept suggestions dozens of times while typing. Asking them to consider the price each time could break that habit.</p>
+<p>For the writing app, I’d keep everyday edits included. I’d bundle a limited number of research reports and show the price of an extra report before it starts. I’d absorb retries caused by our own failures.</p>
+<p>That proposal assumes customers can tell when a research job begins. If the app quietly does research while they type, I’d first give them a separate button to start it. A charge should follow a choice the customer knows they made.</p>
+<p>GitHub announced $30 in monthly credits per existing Business seat for June through August, compared with the standard $19 allowance. It also announced a bill preview.<a href="#source-1">[1]</a></p>
+<p>I’d show what the same usage would cost after the promotion ends. GitHub’s announcement doesn’t tell us whether the change improved profits or renewals.</p>
 </div></article>
-<article id="part-2"><small>02 &nbsp; / &nbsp; Product teardown</small><div>
-<h2>One word, two promises</h2>
-<p>Read the budget controls as a buyer. You want to keep an enthusiastic early adopter from using everyone’s credits. Finance wants to prevent an unapproved invoice. Which budget do you set?</p>
-<p>GitHub’s instructions describe two controls. A user budget stops that person’s credit use, even when the shared pool has plenty left. A spending limit governs extra charges, and by default it sends a notification. The administrator must turn on the stop option to block further metered use.<a href="#source-2">[2]</a><a href="#source-3">[3]</a></p>
-<p>A team can hit the first limit without owing an extra cent. It can also run up a bill without anybody hitting their individual limit. The product gives the buyer flexibility, but the word ‘budget’ alone does a poor job of explaining either outcome.</p>
-<p>Here is how I would rewrite the choices on the setup screen. This is proposed copy based on the documentation, not a capture of GitHub’s interface.</p>
-<section class="note"><small>Proposed setup copy</small><p>Per person · Stop credit use at $30, including credits in the plan.</p><p>Whole team · Notify me at $30 in extra charges. Work may continue and charges can rise.</p><p>Alternative · Block further paid use at $30 in extra charges, even for people below their personal limits.</p></section></div></article>
-<article id="part-3"><small>03 &nbsp; / &nbsp; Workbench</small><div>
-<h2>When does pooling save money?</h2>
-<p>Try a hypothetical team of ten. Their standard Business allowances form a $190 pool. Each light user consumes $10 of credit value. Each heavy user consumes $30. Assume paid usage is on, personal limits allow those amounts and no shared spending limit blocks work.<a href="#source-2">[2]</a><a href="#source-4">[4]</a></p>
+<article id="part-3"><small>03 &nbsp; / &nbsp; Try the numbers</small><div>
+<h2>Would you let one employee use a colleague’s unused credits?</h2>
+<p>Now take the buyer’s side. Imagine you pay for ten Copilot Business subscriptions. GitHub lets the team share the included credits.<a href="#source-2">[2]</a> At $19 per person, that gives the team $190 of AI work before extra charges.<a href="#source-1">[1]</a><a href="#source-4">[4]</a> Move the slider to see what changes when more people use the tool heavily.</p>
+<p>In this hypothetical example, each light user consumes $10 of credit value and each heavy user consumes $30. The calculator assumes the company allows extra charges and nobody is blocked.</p>
 <figure id="pool"><figcaption>Hypothetical · Ten Business seats</figcaption>
 <label for="heavy">Heavy users <strong id="count">6</strong> of 10</label>
 <input type="range" id="heavy" min="0" max="10" value="6" step="1">
@@ -43,21 +52,22 @@
 <p>Start with four heavy users. The team consumes $180, so all the work fits. The fifth adds only $20 to demand but takes the team past the pool. At six, they owe $30 beyond the seats.</p>
 <p>Now imagine a different product with ten separate $19 allowances and no pooling. Six heavy users would each need $11 extra, or $66 together. Four light users would leave $36 unused. Sharing those unused credits explains the entire difference between $66 and $30.</p>
 <p>The savings disappear when everyone is heavy. Pooling helps when coworkers have different needs. It offers no protection against a common deadline that sends everyone to the agent at once.</p>
+<p>If Finance approves only $30 in extra charges, setting a budget can be misleading. GitHub’s individual limit stops a person’s usage. A company spending limit sends an alert by default. An administrator must explicitly turn on the option to stop further paid use.<a href="#source-2">[2]</a><a href="#source-3">[3]</a></p>
 <p>For this team I would allow $30 per person and enforce a $30 shared spending stop if finance cannot approve more. That covers six heavy users in this example. The seventh may be blocked even though the personal limit looks generous. Tell the team that before the deadline.</p>
 <p>For temporary demand, GitHub documents individual overrides with expiry dates.<a href="#source-3">[3]</a> Raising one person’s ceiling can help when the shared budget still has room. It cannot create extra money in that budget.</p>
 </div></article>
-<article id="part-4"><small>04 &nbsp; / &nbsp; Bookshelf</small><div>
-<h2>The half of a deadline leaders forget</h2>
+<article id="part-4"><small>04 &nbsp; / &nbsp; Protecting team time</small><div>
+<h2>Should you give a team more time if leadership interrupted the project?</h2>
 <aside>Ryan Singer · Shape Up · Chapter 8, The Betting Table. Chapter study, not a whole-book review.</aside><p>Basecamp’s rule for unfinished work sounds harsh: when the allotted time runs out, the project gets no automatic extension.<a href="#source-5">[5]</a> The more interesting rule binds management. For those six weeks, leaders promise the team uninterrupted time on that project.<a href="#source-5">[5]</a></p>
-<p>Last time we looked at how much time a problem deserves. This chapter tackles who gets to change the deal once work has started. If a director borrows the team for a launch halfway through, the director has already changed it.</p>
+<p>Suppose a director borrows half the team for a launch. The deadline arrives and the project isn’t finished. Before rejecting an extension, I’d ask what happened to the time the team was promised.</p>
 <p>Singer treats a missed finish as a reason to rethink the approach.<a href="#source-5">[5]</a> I would first check whether leadership supplied the time it offered. Otherwise a team that absorbed repeated emergencies gets the same diagnosis as one that chose an impossible design.</p>
 <p>The chapter also gives a longer project a way forward. Fund a working result for the first cycle, then choose whether the next cycle still deserves the people.<a href="#source-5">[5]</a> A calendar checkpoint alone cannot do this. Someone needs to be able to use what the team built.</p>
 <p>For a hypothetical data migration, I would ask for one customer to complete a transfer, reconcile the totals and recover from an error. A polished import screen with no recovery path leaves the hardest part of the commitment untouched.</p>
 <p>I would read this chapter with the executive who can interrupt the team. Agree on which events justify doing so and who can move the date. Keep a separate plan for contractual or safety commitments that cannot simply expire.</p>
 </div></article>
-<article id="part-5"><small>05 &nbsp; / &nbsp; Leadership</small><div>
-<h2>The message I’d send instead of asking for more time</h2>
-<p>Here’s a fictional note for the migration team. The product lead has to choose between adding more customers and protecting the first one. Notice how the note gives the sponsor a real alternative and names its cost.</p>
+<article id="part-5"><small>05 &nbsp; / &nbsp; Executive communication</small><div>
+<h2>How to cut scope without leaving Sales guessing</h2>
+<p>If you drop a feature from a launch, Sales needs to know what it can still promise. Here’s a fictional note for the migration team. It gives the sponsor a way to restore the missing work and names what would have to wait.</p>
 <section class="note"><small>Example · Friday launch review</small><p>I’m keeping Monday’s transfer for our first customer. We’ve reconciled their totals and restored the original data in rehearsal.</p><p>I’m taking the second file format out of this release. We can import it, but we can’t yet undo a partially completed transfer. Support would have to rebuild the account by hand.</p><p>If the second format is the sales priority, I recommend moving the reporting work out of next cycle to fund recovery. Otherwise I’ll keep reporting on the calendar and tell Sales which files we accept today.</p></section></div></article>
 <section class="refs"><small>Reading list</small><ol><li id="source-1"><a href="https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing">GitHub · Copilot’s transition to usage-based billing ↗</a></li><li id="source-2"><a href="https://docs.github.com/copilot/concepts/billing/budgets-for-usage-based-billing">GitHub Docs · How budgets interact ↗</a></li><li id="source-3"><a href="https://docs.github.com/en/copilot/tutorials/budgets/getting-started-with-budget-controls">GitHub Docs · Setting up budget controls ↗</a></li><li id="source-4"><a href="https://docs.github.com/en/copilot/tutorials/budgets/optimizing-your-budget-configuration">GitHub Docs · Sizing the limits ↗</a></li><li id="source-5"><a href="https://basecamp.com/shapeup/2.2-chapter-08">Ryan Singer · The Betting Table ↗</a></li></ol></section>
 </div></main>

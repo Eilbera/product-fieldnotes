@@ -2,9 +2,9 @@
   {
     "slug": "2026-12-27-fieldnotes",
     "date": "December 27, 2026",
-    "title": "The seat price stayed the same. Who pays for the agent?",
-    "dek": "GitHub changed what counts as a unit of work. Follow the money through Copilot, try the budget simulator, then borrow a rule from Basecamp for saying no to an extension.",
-    "reading_time": "7 min read",
+    "title": "When more customers use your AI feature, do you lose money?",
+    "dek": "You\u2019re about to add AI research to a $20 writing app. Should you include unlimited reports, raise the price or charge extra? Work out where the plan breaks even, then see how GitHub handled the same choice.",
+    "reading_time": "8 min read",
     "topics": [
       "AI pricing",
       "Product design",

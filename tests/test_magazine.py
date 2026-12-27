@@ -35,6 +35,8 @@ def test_magazine_publication():
     from bs4 import BeautifulSoup
     page = BeautifulSoup((ROOT/'reports/2026-12-27-fieldnotes.html').read_text(), 'html.parser')
     assert page.h1.get_text(strip=True) == issue()['title']
+    assert 'Field case' not in page.get_text()
+    assert [s['label'] for s in issue()['stories']] == [a.find(string=True, recursive=False).strip() for a in page.select('nav a')]
     assert len(page.select('article')) == len(issue()['stories'])
     assert page.select_one('input[type=range]') and page.output
     for a in page.select('a[href^="#"]'):

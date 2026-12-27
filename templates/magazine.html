@@ -15,16 +15,16 @@
 <section class="cover">
 <div><small>{{ report.date }} &nbsp; / &nbsp; {{ report.reading_time }}</small><h1>{{ report.title }}</h1><p>{{ report.dek }}</p></div>
 <nav aria-label="In this issue"><small>In this issue</small>
-{% for story in report.stories %}<a href="#part-{{ loop.index }}"><span>0{{ loop.index }}</span> {{ story.kind }} <span>↓</span></a>{% endfor %}
+{% for story in report.stories %}<a href="#part-{{ loop.index }}"><span>0{{ loop.index }}</span> {{ story.label or story.title }} <span>↓</span></a>{% endfor %}
 </nav></section>
 <div id="stories">
 {% for story in report.stories %}
-<article id="part-{{ loop.index }}"><small>0{{ loop.index }} &nbsp; / &nbsp; {{ story.kind }}</small><div>
+<article id="part-{{ loop.index }}"><small>0{{ loop.index }} &nbsp; / &nbsp; {{ story.label or 'Product Fieldnotes' }}</small><div>
 <h2>{{ story.title }}</h2>
 {% if story.access %}<aside>{{ story.access }}</aside>{% endif %}
 {% for paragraph in story.paragraphs %}
 <p>{{ prose(paragraph) }}</p>
-{% if loop.first and story.tool == 'pool' %}
+{% if loop.index == 2 and story.tool == 'pool' %}
 <figure id="pool"><figcaption>Hypothetical · Ten Business seats</figcaption>
 <label for="heavy">Heavy users <strong id="count">6</strong> of 10</label>
 <input type="range" id="heavy" min="0" max="10" value="6" step="1">

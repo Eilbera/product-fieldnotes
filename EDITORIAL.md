@@ -2,6 +2,8 @@
 
 ## Current format: field magazine (v3)
 
+Lead with the decision a PM faces and why it matters. Show the cost of getting it wrong in a familiar example. Teach the underlying concept before introducing the company, who uses its product and who pays. Compare plausible alternatives and explain the trade-offs. Separate editorial options from what the company actually did. Return to the opening example and make a recommendation the reader can adapt. Use plain-language `label` values in the contents; `kind` is internal. Apply the same relevance test to each section.
+
 For new weekly issues use `edition_type: magazine`, `schema_version: 3` and `YYYY-MM-DD-fieldnotes.json`. Follow `content/2026-12-27-fieldnotes.json` for the required metadata and `stories` list. Prior formats below are archive contracts. Their fixed lesson anatomy is not required in v3.
 
 Open with a sourced Field case. Reconstruct a real team's choice and constraints. Show what shipped, what changed from before, and which results are known. Separate documentation, practitioner claims and your interpretation. Seek recent shifts in PM work, not launch quotas. Search practitioner discussions for leads; inspect original evidence. Check the last eight weeks for repeated conclusions, not just repeated titles.
