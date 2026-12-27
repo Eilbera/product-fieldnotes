@@ -20,7 +20,7 @@ GitHub Pages serves the `main` branch from the repository root. Build and verify
 
 ## Learning editions
 
-Use `edition_type: learning_edition` with `schema_version: 2` for new learning reports. Practice, books, and foundations have separate tracks. Frontier developments are optional, with no vendor-news quota. See [EDITORIAL.md](EDITORIAL.md) for fields, selection rules, evidence labels, and publication checks.
+Use `edition_type: magazine` with `schema_version: 3` for new issues. Copy the structure in `content/2026-12-27-fieldnotes.json`, not its issue-specific calculator. See [EDITORIAL.md](EDITORIAL.md) for sourcing and publication rules. Legacy v2 learning editions remain supported. Install beautifulsoup4 alongside pytest and Jinja2 for HTML tests.
 
 The complete pilot is `content/2026-09-12-learning.json`, rendered at `reports/2026-09-12-learning.html`. Earlier editions keep their existing schema and URLs.
 

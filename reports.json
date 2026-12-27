@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-27-fieldnotes",
+    "date": "December 27, 2026",
+    "title": "The seat price stayed the same. Who pays for the agent?",
+    "dek": "GitHub changed what counts as a unit of work. Follow the money through Copilot, try the budget simulator, then borrow a rule from Basecamp for saying no to an extension.",
+    "reading_time": "7 min read",
+    "topics": [
+      "AI pricing",
+      "Product design",
+      "Leadership"
+    ]
+  },
+  {
     "slug": "2026-12-21-learning",
     "date": "December 21, 2026",
     "title": "Choosing a customer segment and testing shared assumptions",

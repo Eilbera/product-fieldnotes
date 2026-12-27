@@ -1,5 +1,17 @@
 # Product Fieldnotes: learning contract
 
+## Current format: field magazine (v3)
+
+For new weekly issues use `edition_type: magazine`, `schema_version: 3` and `YYYY-MM-DD-fieldnotes.json`. Follow `content/2026-12-27-fieldnotes.json` for the required metadata and `stories` list. Prior formats below are archive contracts. Their fixed lesson anatomy is not required in v3.
+
+Open with a sourced Field case. Reconstruct a real team's choice and constraints. Show what shipped, what changed from before, and which results are known. Separate documentation, practitioner claims and your interpretation. Seek recent shifts in PM work, not launch quotas. Search practitioner discussions for leads; inspect original evidence. Check the last eight weeks for repeated conclusions, not just repeated titles.
+
+Rotate independent pieces on commercial judgment, product craft, leadership, AI workflows, distribution and career development. Teach a technique by showing the work. Include a chart, usable calculation, excerpted interface with permission, or labeled design proposal when useful. Use original examples to illuminate a point, not to substitute for the case. Show an actual choice and what it costs. Don't make every conclusion another investigation. Cover a durable idea each week and seek recent books fortnightly. For Bookshelf require `access` and distinguish preview, chapter study and whole-book review. Explain what a reader can apply and where you disagree.
+
+Each story has `kind`, `title`, `paragraphs` with inline [n] citations; `panel` optionally holds `title` and `lines` of original copy. Only original Leadership drafts may omit references. `tool: pool` is specific to the ten-seat calculator. Don't reuse its assumptions in unrelated issues. Keep direct ordered HTTPS sources, evidence notes, privacy checks and historical comparisons. Use a self-contained Telegram lesson with a link; omit routine test logs. No filler to hit a reading-time target.
+
+## Archived v2 specification
+
 ## Purpose
 
 Teach experienced product managers how methods work and where judgment matters. General professional learning is useful without company context. Never imply personal relevance from job title alone.

@@ -1,0 +1,49 @@
+{
+  "edition_type":"magazine", "schema_version":3, "slug":"2026-12-27-fieldnotes", "date":"December 27, 2026",
+  "title":"The seat price stayed the same. Who pays for the agent?",
+  "dek":"GitHub changed what counts as a unit of work. Follow the money through Copilot, try the budget simulator, then borrow a rule from Basecamp for saying no to an extension.",
+  "reading_time":"7 min read", "topics":["AI pricing","Product design","Leadership"],
+  "stories":[
+    {"kind":"Field case", "title":"What a request used to hide", "paragraphs":[
+      "A developer asks what a function does. Another sends an agent off for hours to change a repository. GitHub says those two requests could cost the customer the same under its old system.[1]",
+      "A request made sense as a rough measure of how often somebody asked for help. Once the software could keep working after the person walked away, the request stopped telling the supplier much about the cost of saying yes.",
+      "For its June 2026 transition, GitHub kept Copilot Business at $19 per seat per month. It replaced premium requests with credits that reflect the model and the volume of input, output and cached text.[1] Code completions and Next Edit suggestions stayed outside that meter.[1]",
+      "That last choice deserves attention. Imagine asking developers to consider the price of every small suggestion as they type. Keeping that interaction included protects a habit. A long delegated task gives the user a more natural moment to weigh cost against benefit.",
+      "GitHub also announced a bill preview and temporary extra credits for existing business customers.[1] Those solve different problems. A preview helps the buyer understand the new unit. A temporary allowance postpones the financial consequence.",
+      "The standard Business allowance was $19 in credit value per seat. The announced June through August promotion raised that to $30 for existing Business customers.[1] A purchasing team using only those months to forecast spending could miss the jump when that cushion disappeared.",
+      "I would put two totals on every transition invoice: what you owe today and what the same work would cost without the promotion. That makes the first ordinary invoice less of a surprise. GitHub’s announcement explains its rationale, but gives us no measure of renewal or margin improvement."
+    ]},
+    {"kind":"Product teardown", "title":"One word, two promises", "paragraphs":[
+      "Read the budget controls as a buyer. You want to keep an enthusiastic early adopter from using everyone’s credits. Finance wants to prevent an unapproved invoice. Which budget do you set?",
+      "GitHub’s instructions describe two controls. A user budget stops that person’s credit use, even when the shared pool has plenty left. A spending limit governs extra charges, and by default it sends a notification. The administrator must turn on the stop option to block further metered use.[2][3]",
+      "A team can hit the first limit without owing an extra cent. It can also run up a bill without anybody hitting their individual limit. The product gives the buyer flexibility, but the word ‘budget’ alone does a poor job of explaining either outcome.",
+      "Here is how I would rewrite the choices on the setup screen. This is proposed copy based on the documentation, not a capture of GitHub’s interface."
+    ], "panel":{"title":"Proposed setup copy", "lines":["Per person · Stop credit use at $30, including credits in the plan.","Whole team · Notify me at $30 in extra charges. Work may continue and charges can rise.","Alternative · Block further paid use at $30 in extra charges, even for people below their personal limits."]}},
+    {"kind":"Workbench", "title":"When does pooling save money?", "tool":"pool", "paragraphs":[
+      "Try a hypothetical team of ten. Their standard Business allowances form a $190 pool. Each light user consumes $10 of credit value. Each heavy user consumes $30. Assume paid usage is on, personal limits allow those amounts and no shared spending limit blocks work.[2][4]",
+      "Start with four heavy users. The team consumes $180, so all the work fits. The fifth adds only $20 to demand but takes the team past the pool. At six, they owe $30 beyond the seats.",
+      "Now imagine a different product with ten separate $19 allowances and no pooling. Six heavy users would each need $11 extra, or $66 together. Four light users would leave $36 unused. Sharing those unused credits explains the entire difference between $66 and $30.",
+      "The savings disappear when everyone is heavy. Pooling helps when coworkers have different needs. It offers no protection against a common deadline that sends everyone to the agent at once.",
+      "For this team I would allow $30 per person and enforce a $30 shared spending stop if finance cannot approve more. That covers six heavy users in this example. The seventh may be blocked even though the personal limit looks generous. Tell the team that before the deadline.",
+      "For temporary demand, GitHub documents individual overrides with expiry dates.[3] Raising one person’s ceiling can help when the shared budget still has room. It cannot create extra money in that budget."
+    ]},
+    {"kind":"Bookshelf", "title":"The half of a deadline leaders forget", "access":"Ryan Singer · Shape Up · Chapter 8, The Betting Table. Chapter study, not a whole-book review.", "paragraphs":[
+      "Basecamp’s rule for unfinished work sounds harsh: when the allotted time runs out, the project gets no automatic extension.[5] The more interesting rule binds management. For those six weeks, leaders promise the team uninterrupted time on that project.[5]",
+      "Last time we looked at how much time a problem deserves. This chapter tackles who gets to change the deal once work has started. If a director borrows the team for a launch halfway through, the director has already changed it.",
+      "Singer treats a missed finish as a reason to rethink the approach.[5] I would first check whether leadership supplied the time it offered. Otherwise a team that absorbed repeated emergencies gets the same diagnosis as one that chose an impossible design.",
+      "The chapter also gives a longer project a way forward. Fund a working result for the first cycle, then choose whether the next cycle still deserves the people.[5] A calendar checkpoint alone cannot do this. Someone needs to be able to use what the team built.",
+      "For a hypothetical data migration, I would ask for one customer to complete a transfer, reconcile the totals and recover from an error. A polished import screen with no recovery path leaves the hardest part of the commitment untouched.",
+      "I would read this chapter with the executive who can interrupt the team. Agree on which events justify doing so and who can move the date. Keep a separate plan for contractual or safety commitments that cannot simply expire."
+    ]},
+    {"kind":"Leadership", "title":"The message I’d send instead of asking for more time", "paragraphs":[
+      "Here’s a fictional note for the migration team. The product lead has to choose between adding more customers and protecting the first one. Notice how the note gives the sponsor a real alternative and names its cost."
+    ],"panel":{"title":"Example · Friday launch review", "lines":["I’m keeping Monday’s transfer for our first customer. We’ve reconciled their totals and restored the original data in rehearsal.","I’m taking the second file format out of this release. We can import it, but we can’t yet undo a partially completed transfer. Support would have to rebuild the account by hand.","If the second format is the sales priority, I recommend moving the reporting work out of next cycle to fund recovery. Otherwise I’ll keep reporting on the calendar and tell Sales which files we accept today."]}}
+  ],
+  "sources":[
+    {"id":1,"title":"GitHub · Copilot’s transition to usage-based billing","url":"https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing"},
+    {"id":2,"title":"GitHub Docs · How budgets interact","url":"https://docs.github.com/copilot/concepts/billing/budgets-for-usage-based-billing"},
+    {"id":3,"title":"GitHub Docs · Setting up budget controls","url":"https://docs.github.com/en/copilot/tutorials/budgets/getting-started-with-budget-controls"},
+    {"id":4,"title":"GitHub Docs · Sizing the limits","url":"https://docs.github.com/en/copilot/tutorials/budgets/optimizing-your-budget-configuration"},
+    {"id":5,"title":"Ryan Singer · The Betting Table","url":"https://basecamp.com/shapeup/2.2-chapter-08"}
+  ]
+}

@@ -35,11 +35,13 @@ def load_reports(content_dir: Path | None = None) -> list[dict]:
         with path.open(encoding="utf-8") as handle:
             report = json.load(handle)
         required = {"slug", "date", "title", "dek", "developments", "sources"}
-        if report.get("edition_type") == "learning_edition":
+        if report.get("edition_type") in ("learning_edition", "magazine"):
             required.discard("developments")
         missing = required - report.keys()
         if missing:
             raise ValueError(f"{path.name} missing: {', '.join(sorted(missing))}")
+        if report.get('edition_type') == 'magazine':
+            validate_magazine(report, path.stem)
         source_ids = {int(item["id"]) for item in report["sources"]}
         used_ids: set[int] = set()
         for item in report.get("developments", []):
@@ -58,19 +60,73 @@ def load_reports(content_dir: Path | None = None) -> list[dict]:
         raise ValueError("No report JSON files found")
     return reports
 
+def validate_magazine(report, stem):
+    import re
+    from datetime import date
+    from urllib.parse import urlsplit
+
+    def text(value):
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError('Expected nonempty editorial text')
+        return value
+
+    if report.get('schema_version') != 3 or report['slug'] != stem or not re.fullmatch(r'\d{4}-\d{2}-\d{2}-fieldnotes', stem):
+        raise ValueError('Invalid magazine version or slug')
+    if date.fromisoformat(stem[:10]).strftime('%B %d, %Y').replace(' 0', ' ') != report['date']:
+        raise ValueError('Magazine date mismatch')
+    for key in ('title', 'dek', 'reading_time'):
+        text(report.get(key))
+    if not isinstance(report.get('topics'), list) or not report['topics']:
+        raise ValueError('Missing topics')
+    for topic in report['topics']:
+        text(topic)
+    for n, source in enumerate(report['sources'], 1):
+        text(source.get('title'))
+        url = urlsplit(text(source.get('url')))
+        if source.get('id') != n or url.scheme != 'https' or not url.hostname:
+            raise ValueError('Bad magazine source')
+    stories = report.get('stories')
+    if not stories or stories[0].get('kind') != 'Field case':
+        raise ValueError('Lead with a field case')
+    used = set()
+    for story in stories:
+        text(story.get('title'))
+        kind = text(story.get('kind'))
+        if kind == 'Bookshelf' or 'access' in story:
+            text(story.get('access'))
+        paragraphs = story.get('paragraphs')
+        if not isinstance(paragraphs, list) or not paragraphs:
+            raise ValueError('Missing paragraphs')
+        refs = set(re.findall(r'\[([0-9]+)\]', ' '.join(map(text, paragraphs))))
+        if not refs and kind != 'Leadership':
+            raise ValueError('Missing story citation')
+        used.update(refs)
+        if 'panel' in story:
+            text(story['panel'].get('title'))
+            lines = story['panel'].get('lines')
+            if not isinstance(lines, list) or not lines:
+                raise ValueError('Missing panel copy')
+            for line in lines:
+                text(line)
+    if used != {str(s['id']) for s in report['sources']}:
+        raise ValueError('Unmatched source references')
+
+
 def build() -> None:
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "xml"]), trim_blocks=True, lstrip_blocks=True)
-    report_template = env.get_template("report.html")
+    def render(report, base):
+        name = 'magazine.html' if report.get('edition_type') == 'magazine' else 'report.html'
+        return env.get_template(name).render(report=report, base=base)
     archive_template = env.get_template("archive.html")
     reports = load_reports()
     REPORTS.mkdir(parents=True, exist_ok=True)
 
     for report in reports:
-        output = report_template.render(report=report, base="../")
+        output = render(report, '../')
         (REPORTS / f"{report['slug']}.html").write_text(output, encoding="utf-8")
 
     latest = reports[0]
-    (ROOT / "index.html").write_text(report_template.render(report=latest, base=""), encoding="utf-8")
+    (ROOT / "index.html").write_text(render(latest, ''), encoding="utf-8")
     (ROOT / "archive.html").write_text(archive_template.render(reports=reports), encoding="utf-8")
     (ROOT / "reports.json").write_text(json.dumps([
         {key: report[key] for key in ("slug", "date", "title", "dek", "reading_time", "topics")}

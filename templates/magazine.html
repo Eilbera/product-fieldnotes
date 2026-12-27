@@ -1,0 +1,42 @@
+{% macro prose(text) -%}
+{% for part in text.split('[') %}{% set n = part.partition(']')[0] %}{% if loop.first %}{{ part }}{% elif ']' in part and n.isdigit() %}<a href="#source-{{ n }}">[{{ n }}]</a>{{ part.partition(']')[2] }}{% else %}[{{ part }}{% endif %}{% endfor %}
+{%- endmacro %}
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ report.title }} · Product Fieldnotes</title>
+<meta name="description" content="{{ report.dek }}">
+<link rel="stylesheet" href="{{ base }}assets/css/press.css">
+<script defer src="{{ base }}assets/js/press.js"></script>
+</head><body id="top">
+<a class="skip" href="#stories">Skip to stories</a>
+<header><a class="logo" href="{{ base }}index.html">Product Fieldnotes</a><a href="{{ base }}archive.html">Archive ↗</a><button type="button" id="theme" aria-label="Toggle color theme">◐</button></header>
+<main>
+<section class="cover">
+<div><small>{{ report.date }} &nbsp; / &nbsp; {{ report.reading_time }}</small><h1>{{ report.title }}</h1><p>{{ report.dek }}</p></div>
+<nav aria-label="In this issue"><small>In this issue</small>
+{% for story in report.stories %}<a href="#part-{{ loop.index }}"><span>0{{ loop.index }}</span> {{ story.kind }} <span>↓</span></a>{% endfor %}
+</nav></section>
+<div id="stories">
+{% for story in report.stories %}
+<article id="part-{{ loop.index }}"><small>0{{ loop.index }} &nbsp; / &nbsp; {{ story.kind }}</small><div>
+<h2>{{ story.title }}</h2>
+{% if story.access %}<aside>{{ story.access }}</aside>{% endif %}
+{% for paragraph in story.paragraphs %}
+<p>{{ prose(paragraph) }}</p>
+{% if loop.first and story.tool == 'pool' %}
+<figure id="pool"><figcaption>Hypothetical · Ten Business seats</figcaption>
+<label for="heavy">Heavy users <strong id="count">6</strong> of 10</label>
+<input type="range" id="heavy" min="0" max="10" value="6" step="1">
+<output for="heavy"><span>Credit value consumed <b id="total">$220</b></span>
+<span>Extra charge with pooling <b id="shared">$30</b></span><span>Extra if credits stayed separate <b id="solo">$66</b></span></output>
+<aside>Shared allowance: $190. Extra charges exclude seat fees, taxes and other services. The separate-credit option is a comparison, not a GitHub offer.</aside></figure>
+{% endif %}
+{% endfor %}
+{% if story.panel %}<section class="note"><small>{{ story.panel.title }}</small>{% for line in story.panel.lines %}<p>{{ line }}</p>{% endfor %}</section>{% endif %}
+</div></article>
+{% endfor %}
+<section class="refs"><small>Reading list</small><ol>{% for source in report.sources %}<li id="source-{{ source.id }}"><a href="{{ source.url }}">{{ source.title }} ↗</a></li>{% endfor %}</ol></section>
+</div></main>
+<footer id="about">Product Fieldnotes · Cases, tools and books for product leaders.<a href="#top">Back to top ↑</a></footer>
+</body></html>
