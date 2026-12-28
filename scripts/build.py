@@ -101,6 +101,19 @@ def validate_magazine(report, stem):
         if not refs and kind != 'Leadership':
             raise ValueError('Missing story citation')
         used.update(refs)
+        if 'comparison' in story:
+            table = story['comparison']
+            if not isinstance(table, dict):
+                raise ValueError('Invalid comparison')
+            text(table.get('caption'))
+            headers, rows = table.get('headers'), table.get('rows')
+            if not isinstance(headers, list) or len(headers) < 3 or not isinstance(rows, list) or not rows:
+                raise ValueError('Missing comparison choices or rows')
+            for row in [headers, *rows]:
+                if not isinstance(row, list) or len(row) != len(headers):
+                    raise ValueError('Incomplete comparison row')
+                for cell in row:
+                    text(cell)
         if 'panel' in story:
             text(story['panel'].get('title'))
             lines = story['panel'].get('lines')

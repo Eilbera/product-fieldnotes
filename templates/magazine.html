@@ -24,6 +24,14 @@
 {% if story.access %}<aside>{{ story.access }}</aside>{% endif %}
 {% for paragraph in story.paragraphs %}
 <p>{{ prose(paragraph) }}</p>
+{% if loop.first and story.comparison %}
+{% set table = story.comparison %}
+<div class="compare" tabindex="0" role="region" aria-label="{{ table.caption }}">
+<table><caption>{{ table.caption }}</caption>
+<thead><tr>{% for cell in table.headers %}<th scope="col">{{ cell }}</th>{% endfor %}</tr></thead>
+<tbody>{% for row in table.rows %}<tr><th scope="row">{{ row[0] }}</th>{% for cell in row[1:] %}<td>{{ cell }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+</table></div>
+{% endif %}
 {% if loop.index == 2 and story.tool == 'pool' %}
 <figure id="pool"><figcaption>Hypothetical · Ten Business seats</figcaption>
 <label for="heavy">Heavy users <strong id="count">6</strong> of 10</label>

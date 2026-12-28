@@ -2,6 +2,8 @@
 
 ## Current format: field magazine (v3)
 
+When comparing two choices, show them rather than describing an exercise. A story can include `comparison` with a text `caption`, `headers` (criterion then at least two options), and `rows` (equal-length arrays of plain text). It renders after the first paragraph. Introduce sources or identify hypothetical inputs immediately before it. Use `panel` for a worked example, such as the actual wording of a leadership recommendation. Write the Telegram message as a self-contained lesson with a link, not section previews.
+
 Lead with the decision a PM faces and why it matters. Show the cost of getting it wrong in a familiar example. Teach the underlying concept before introducing the company, who uses its product and who pays. Compare plausible alternatives and explain the trade-offs. Separate editorial options from what the company actually did. Return to the opening example and make a recommendation the reader can adapt. Use plain-language `label` values in the contents; `kind` is internal. Apply the same relevance test to each section.
 
 For new weekly issues use `edition_type: magazine`, `schema_version: 3` and `YYYY-MM-DD-fieldnotes.json`. Follow `content/2026-12-27-fieldnotes.json` for the required metadata and `stories` list. Prior formats below are archive contracts. Their fixed lesson anatomy is not required in v3.
